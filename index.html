@@ -6,136 +6,263 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080d1b">
 <title>اعتکاف رجبیه مسجد حسنین | ۱۴۰۵</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Vazirmatn,Tahoma,sans-serif;
-  color:#fff;
-  background:#080d1b;
-  line-height:2;
+* {
+  box-sizing: border-box;
 }
-.hero{
-  min-height:100vh;
-  padding:55px 18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
+
+body {
+  margin: 0;
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  color: #fff;
+  background: #080d1b;
+  line-height: 2;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 55px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   background:
-    radial-gradient(ellipse at 50% 15%,#34466b 0%,transparent 55%),
-    linear-gradient(145deg,#080d1b,#14213b 65%,#080d1b);
+    radial-gradient(ellipse at 50% 15%, #34466b 0%, transparent 55%),
+    linear-gradient(145deg, #080d1b, #14213b 65%, #080d1b);
 }
-.container{width:100%;max-width:680px;margin:auto}
-.symbol{
-  width:88px;height:88px;margin:0 auto 22px;
-  border:1px solid #d6ad55;border-radius:50%;
-  display:grid;place-items:center;
-  color:#e8c477;font-size:42px;
-  box-shadow:0 0 35px #d6ad5525;
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
 }
-.tag{
-  display:inline-block;padding:5px 17px;
-  border:1px solid #b78e43;border-radius:30px;
-  color:#e9c779;font-size:13px;
+
+.symbol {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 22px;
+  border: 1px solid #d6ad55;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #e8c477;
+  font-size: 42px;
+  box-shadow: 0 0 35px #d6ad5525;
 }
-h1{color:#f1d18a;font-size:35px;line-height:1.6;margin:18px 0 5px}
-.subtitle{font-size:20px;margin:0}
-.description{color:#c3ccdc;margin:20px auto;max-width:530px}
-.event{
-  margin:28px 0;padding:20px;
-  border:1px solid #9c783c;border-radius:18px;
-  background:#ffffff08;
+
+.tag {
+  display: inline-block;
+  padding: 5px 17px;
+  border: 1px solid #b78e43;
+  border-radius: 30px;
+  color: #e9c779;
+  font-size: 13px;
 }
-.event strong{display:block;color:#f1d18a;font-size:23px}
-.event small{color:#bfc9da}
-.info{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:12px;margin:22px 0;
+
+h1 {
+  color: #f1d18a;
+  font-size: 35px;
+  line-height: 1.6;
+  margin: 18px 0 5px;
 }
-.item{
-  padding:15px 10px;border-radius:14px;
-  background:#ffffff0b;border:1px solid #ffffff15;
-  color:#dce3ee;font-size:14px;
+
+.subtitle {
+  font-size: 20px;
+  margin: 0;
 }
-.item b{display:block;color:#edcc83;font-size:16px}
-.cta{
-  display:block;margin:25px auto 12px;
-  padding:15px 20px;max-width:430px;
-  border-radius:14px;text-decoration:none;
-  color:#17120a;font-weight:900;font-size:17px;
-  background:linear-gradient(110deg,#b88b3c,#f4d58e,#bd9145);
-  box-shadow:0 8px 30px #c79b4b30;
+
+.description {
+  color: #c3ccdc;
+  margin: 20px auto;
+  max-width: 530px;
 }
-.contact{
-  display:inline-block;margin-top:12px;
-  color:#e9c779;text-decoration:none;
-  border-bottom:1px dashed #e9c779;
+
+.event {
+  margin: 28px 0;
+  padding: 20px;
+  border: 1px solid #9c783c;
+  border-radius: 18px;
+  background: #ffffff08;
 }
-.footer{margin-top:35px;color:#8490a5;font-size:12px}
-@media(max-width:440px){
-  h1{font-size:29px}
-  .info{grid-template-columns:1fr}
+
+.event strong {
+  display: block;
+  color: #f1d18a;
+  font-size: 25px;
+}
+
+.event .rajab {
+  color: #e9c779;
+  font-size: 17px;
+}
+
+.event .days {
+  color: #fff;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.event .holiday {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #d6ad5520;
+  color: #f1d18a;
+  font-size: 13px;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.item {
+  padding: 15px 10px;
+  border-radius: 14px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff15;
+  color: #dce3ee;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.item b {
+  display: block;
+  color: #edcc83;
+  font-size: 19px;
+  font-weight: 800;
+  margin-top: 5px;
+}
+
+.cta {
+  display: block;
+  margin: 25px auto 12px;
+  padding: 15px 20px;
+  max-width: 430px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #17120a;
+  font-weight: 900;
+  font-size: 17px;
+  background: linear-gradient(110deg, #b88b3c, #f4d58e, #bd9145);
+  box-shadow: 0 8px 30px #c79b4b30;
+}
+
+.cta:active {
+  transform: scale(0.98);
+}
+
+.contact {
+  display: inline-block;
+  margin-top: 12px;
+  color: #e9c779;
+  text-decoration: none;
+  border-bottom: 1px dashed #e9c779;
+}
+
+.footer {
+  margin-top: 35px;
+  color: #8490a5;
+  font-size: 12px;
+}
+
+@media (max-width: 440px) {
+  h1 {
+    font-size: 29px;
+  }
+
+  .info {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <section class="hero">
 <div class="container">
 
-<div class="symbol">☪</div>
+  <div class="symbol">☪</div>
 
-<span class="tag">ثبت‌نام اعتکاف رجبیه ۱۴۰۵</span>
+  <span class="tag">ثبت‌نام اعتکاف رجبیه ۱۴۰۵</span>
 
-<h1>اعتکاف رجبیه<br>مسجد حسنین</h1>
-<p class="subtitle">۳ روز شارژ معنوی</p>
+  <h1>اعتکاف رجبیه<br>مسجد حسنین</h1>
 
-<p class="description">
-سه روز فاصله گرفتن از روزمرگی‌ها؛
-فرصتی برای خلوت با خدا، ساختن حال خوب
-و تجربه‌ای متفاوت در کنار دوستان.
-</p>
+  <p class="subtitle">۳ روز شارژ معنوی</p>
 
-<div class="event">
-  <small>زمان برگزاری</small>
-  <strong>۱۳ تا ۱۵ رجب</strong>
-  <small>تاریخ شمسی متعاقباً اعلام می‌شود</small>
-</div>
+  <p class="description">
+    سه روز فاصله گرفتن از روزمرگی‌ها؛
+    فرصتی برای خلوت با خدا، ساختن حال خوب
+    و تجربه‌ای متفاوت در کنار دوستان.
+  </p>
 
-<div class="info">
-  <div class="item">
-    <b>ویژه نوجوانان پسر</b>
-    مخصوص جمع نوجوانان
+  <div class="event">
+    <small>زمان برگزاری</small>
+
+    <strong>۲ تا ۴ دی ۱۴۰۵</strong>
+
+    <div class="rajab">
+      مصادف با ۱۳، ۱۴ و ۱۵ رجب
+    </div>
+
+    <div class="days">
+      چهارشنبه • پنجشنبه • جمعه
+    </div>
+
+    <div class="holiday">
+      چهارشنبه؛ ولادت امام علی (ع) و تعطیل رسمی است.
+    </div>
   </div>
-  <div class="item">
-    <b>مسجد حسنین</b>
-    محل برگزاری اعتکاف
-  </div>
-  <div class="item">
-    <b>ظرفیت محدود</b>
-    ثبت‌نام تا تکمیل ظرفیت
-  </div>
-  <div class="item">
-    <b>اولویت صفائیه</b>
-    اولویت با ساکنان صفائیه
-  </div>
-</div>
 
-<a class="cta" href="https://survey.porsline.ir/s/NWfb01Up">
-  ورود به فرم ثبت‌نام ۱۴۰۵
-</a>
+  <div class="info">
 
-<a class="contact" href="https://eitaa.com/@Eatcaf_hasanain" target="_blank" rel="noopener">
-  اطلاعیه‌ها و ارتباط در ایتا
-</a>
+    <div class="item">
+      با تمرکز روی
+      <b>نوجوانان پسر</b>
+    </div>
 
-<div class="footer">
-  اعتکاف رجبیه مسجد حسنین | ۱۴۰۵
-</div>
+    <div class="item">
+      محل برگزاری اعتکاف
+      <b>مسجد حسنین</b>
+    </div>
+
+    <div class="item">
+      ظرفیت ۲۵۰ نفر
+      <b>ظرفیت محدود</b>
+    </div>
+
+    <div class="item">
+      اولویت با
+      <b>ساکنین صفائیه</b>
+    </div>
+
+  </div>
+
+  <a class="cta"
+     href="https://survey.porsline.ir/s/NWfb01Up">
+    ورود به فرم ثبت‌نام ۱۴۰۵
+  </a>
+
+  <a class="contact"
+     href="https://eitaa.com/masjedehasanein"
+     target="_blank"
+     rel="noopener">
+    اطلاعیه‌ها و ارتباط در ایتا
+  </a>
+
+  <div class="footer">
+    اعتکاف رجبیه مسجد حسنین | ۱۴۰۵
+  </div>
 
 </div>
 </section>
+
 </body>
 </html>
