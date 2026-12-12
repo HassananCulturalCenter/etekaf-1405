@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<title>اطلاعات پرداخت | اعتکاف ۱۴۰۵</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  padding:25px 16px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+    radial-gradient(ellipse at top,#263958,transparent 65%),
+    #080d1b;
+  color:white;
+  font-family:Vazirmatn,Tahoma,sans-serif;
+  text-align:center;
+}
+.container{width:100%;max-width:470px}
+.card{
+  padding:30px 22px;
+  border:1px solid #9e7b42;
+  border-radius:22px;
+  background:#ffffff09;
+  box-shadow:0 15px 55px #0005;
+}
+.symbol{
+  font-size:38px;
+  color:#e9c779;
+}
+h1{font-size:25px;color:#f1d18a;margin:8px 0}
+.description{font-size:14px;color:#c1cada}
+.section{
+  margin-top:23px;
+  padding:16px;
+  border-radius:15px;
+  background:#ffffff09;
+  border:1px solid #ffffff17;
+}
+.label{font-size:13px;color:#c5cddd}
+.number{
+  direction:ltr;
+  display:block;
+  font-size:21px;
+  font-weight:800;
+  color:#f1d18a;
+  margin:7px 0 12px;
+  letter-spacing:1px;
+}
+button,.eitaa{
+  display:block;
+  width:100%;
+  border:0;
+  border-radius:11px;
+  padding:13px;
+  font-family:inherit;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+  text-decoration:none;
+}
+.copy{
+  background:linear-gradient(110deg,#b88b3c,#f4d58e);
+  color:#17120a;
+}
+.eitaa{
+  margin-top:22px;
+  background:#263c60;
+  color:#fff;
+  border:1px solid #d6ad55;
+}
+#message{
+  min-height:28px;
+  margin-top:12px;
+  color:#f1d18a;
+  font-size:13px;
+}
+.footer{margin-top:20px;color:#8995a8;font-size:12px}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="card">
+
+<div class="symbol">☪</div>
+<h1>اعتکاف رجبیه مسجد حسنین</h1>
+<p class="description">
+اطلاعات پرداخت و راه ارتباطی
+</p>
+
+<div class="section">
+  <div class="label">شماره کارت</div>
+  <span class="number" id="cardNumber">6037691990519415</span>
+  <button class="copy" onclick="copyText('cardNumber','شماره کارت')">
+    کپی شماره کارت
+  </button>
+</div>
+
+<div class="section">
+  <div class="label">شماره تماس</div>
+  <span class="number" id="phoneNumber">09135275581</span>
+  <button class="copy" onclick="copyText('phoneNumber','شماره تماس')">
+    کپی شماره تماس
+  </button>
+</div>
+
+<div id="message" aria-live="polite"></div>
+
+<a class="eitaa"
+   href="https://eitaa.com/@Mohammad_sadegh3682"
+   target="_blank" rel="noopener">
+  ورود به ایتا
+</a>
+
+<div class="footer">
+  اعتکاف رجبیه مسجد حسنین | ۱۴۰۵
+</div>
+
+</div>
+</div>
+
+<script>
+async function copyText(id,label){
+  const value=document.getElementById(id).textContent.trim();
+  const message=document.getElementById('message');
+
+  try{
+    if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(value);
+    }else{
+      const area=document.createElement('textarea');
+      area.value=value;
+      area.style.position='fixed';
+      area.style.opacity='0';
+      document.body.appendChild(area);
+      area.select();
+      const success=document.execCommand('copy');
+      area.remove();
+      if(!success) throw new Error('copy failed');
+    }
+    message.textContent=label+' با موفقیت کپی شد.';
+  }catch(error){
+    message.textContent='کپی خودکار انجام نشد؛ لطفاً شماره را دستی انتخاب و کپی کن.';
+  }
+}
+</script>
+</body>
+</html>
