@@ -289,5 +289,40 @@ h1 {
 </div>
 </section>
 
+
+<script>
+(() => {
+  // شناسه فقط تا پایان نشست مرورگر نگهداری می‌شود و برای شناسایی هویت نیست.
+  const STORAGE_KEY = "etekaf_session_id";
+  let visitorId = sessionStorage.getItem(STORAGE_KEY);
+
+  if (!visitorId) {
+    if (window.crypto && typeof crypto.randomUUID === "function") {
+      visitorId = crypto.randomUUID();
+    } else {
+      // شناسه تصادفی جایگزین برای مرورگرهای قدیمی‌تر
+      visitorId = "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, c => {
+        const r = Math.random() * 16 | 0;
+        return (c === "x" ? r : (r & 3 | 8)).toString(16);
+      });
+    }
+    sessionStorage.setItem(STORAGE_KEY, visitorId);
+  }
+
+  fetch("https://etekaf-monitor.hassananculturalcenter-safaiyeh.workers.dev/track", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      visitor_id: visitorId,
+      event_type: "page_view",
+      page_path: location.pathname
+    }),
+    keepalive: true
+  }).catch(() => {
+    // اگر سرویس در دسترس نبود، نمایش و کارکرد سایت اصلی مختل نمی‌شود.
+  });
+})();
+</script>
+
 </body>
 </html>
